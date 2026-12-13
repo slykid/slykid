@@ -5,7 +5,8 @@
 
 - 📝 Blog: [Codiction](https://codiction.github.io) — 온프렘에서 AWS로, 파이프라인에서 모델로 가는 기록
 - 🗂️ Archive: [Tistory](https://slyk1d.tistory.com)
-- 🎓 서강대학교 AI·SW대학원 석사과정 · ADP(데이터분석 전문가)
+- 🎓 서강대학교 AI·SW대학원 석사과정 (데이터사이언스·인공지능, 2025.03 – 2027.08 졸업 예정)
+- 📜 ADP(데이터분석 전문가) · SQLD · 정보처리기사
 
 ---
 
@@ -80,5 +81,5 @@
 |---|---|---|---|
 | [Codiction](https://codiction.github.io) | 2026.12 – | 기술 블로그. 온프렘 → AWS 마이그레이션 실전기와 DE → MLOps 연재, GitHub Actions 자동 배포 | Jekyll, GitHub Actions |
 | Quant MLOps Pipeline | 2027.01 – | 시장 데이터 수집 파이프라인을 학습 · 실험 관리 · 배포 · 모니터링까지 확장하는 개인 프로젝트 (진행 중) | Python, Spark, MLflow, Docker |
-| Data Center Cooling RL | 2026 | 데이터센터 냉각 제어 강화학습, SAC · TD3 · PPO 성능 비교 (대학원 프로젝트) | Python, PyTorch, Stable-Baselines3 |
+| Data Center Cooling RL | 2026.05 | 데이터센터 냉각 제어 강화학습, SAC · TD3 · PPO 성능 비교 (대학원 프로젝트) | Python, PyTorch, Stable-Baselines3 |
 
