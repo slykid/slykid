@@ -1,4 +1,4 @@
-### Data Engineer → MLOps · From Pipeline to Model
+### Data Engineer → ML Engineer · From Pipeline to Model
  
 **SLYKID**, a data engineer who builds the pipelines models run on — and is now taking them all the way to production.<br>
 A data engineer building the path from data to models, and from models to services.
