@@ -46,7 +46,7 @@
 ## 🗒️ Experience
 
 ### NICE ZiniData (Seoul, Korea) — Data Engineer · DataOps Team Lead
-* 2019.04 – 2026.12 *
+*2019.04 – 2026.12*
 - 온프렘 Hadoop/Hive 플랫폼의 **AWS 레이크하우스(Glue · Iceberg · Lake Formation · S3) 마이그레이션을 기획부터 구현까지 리딩**
 - Airflow · Spark 기반 데이터 파이프라인 구축과 운영 자동화
 - 카드사 · POS 데이터 기반 **업종 분류 모델** 개발 · 운영 · 재학습, POS 데이터 기반 메뉴 분류 모델 개발
@@ -54,7 +54,7 @@
 - 팀원 전원 이탈 이후 **팀을 재구성하고 DataOps 팀장**으로 팀 운영
 
 ### B-UM Soft (Seoul, Korea) — Data Analyst
-* 2018.01 – 2019.04 *
+*2018.01 – 2019.04*
 - 여행 추천 알고리즘 개발
 - Hadoop / Spark 기반 분석 플랫폼 구축
 - 문화기술 컨설팅, Hyperledger Fabric 기반 채용정보 플랫폼 컨설팅
@@ -62,16 +62,23 @@
 ---
 
 ## 📈 Projects
-
+ 
+### Work
+| Project | Duration | Description | Tech Stacks |
+|---|---|---|---|
+| AWS Migration & Modernization | 2026.01 – 2026.12 | 온프렘 Hadoop 기반 운영 데이터와 파이프라인을 AWS로 이관 · 현대화하는 실무 리드. 운영 파이프라인 36개 이관 (12월 기준 24개 완료) | MWAA, Glue, EMR, Lake Formation, S3 |
+| AWS Migration PoC | 2025.07 – 2025.12 | 운영 파이프라인 11개로 AWS 이관 가능성 검증. 데이터 이관 · 접근제어 · 분석환경(SMUS) 테스트, 기존 모델 라이브러리 포팅 · 최적화 실험 | MWAA, Glue, EMR, SMUS, DataSync |
+| 운영 파이프라인 효율화 | 2025.01 – 2025.06 | 수집~납품 파이프라인 36개 중 27개 개선. 파일 포맷 · 캐시 최적화로 평균 처리시간 7h → 3h, 분류 로직 재학습, 주소 정제 검수 로직 추가 | Airflow, Spark |
+| 메뉴 카테고리 분류 고도화 | 2024.01 – 2024.12 | SAS 전처리 로직을 Spark SQL로 포팅, 형태소 분석 · 비지도 분석 후 딥러닝 분류 모델 개발 (커버리지 90 → 95%, 재현율 80 → 82%) | Spark SQL, Scala, Python, Deep Learning |
+| 메타정보관리시스템 구축 | 2022.01 – 2022.06 | Apache Atlas로 사내 데이터 328종의 메타데이터 · 접근권한 관리 체계 구축 | Apache Atlas |
+| POS 메뉴 표준화 파이프라인 | 2021.01 – 2021.12 | POS 데이터 수집부터 업종 매핑 · 메뉴 표준화 · 납품 데이터 생성까지 자동화 | Airflow |
+| 가맹점 업종 분류 모델 | 2019.10 – 2022.12 | CNN-LSTM 업종 분류 모델 운영 (정확도 83~85%), 입수 · 전처리 · 예측 · 납품 파이프라인 구축 | TensorFlow, Airflow, Spark, PostgreSQL |
+| 사내 빅데이터 분석 플랫폼 | 2018.01 – 2019.04 | Hadoop · Spark · Hive · Zeppelin 기반 분석 플랫폼 구축 (B-UM Soft) | Hadoop, Spark, Hive, Zeppelin |
+ 
+### Side
 | Project | Duration | Description | Tech Stacks |
 |---|---|---|---|
 | [Codiction](https://codiction.github.io) | 2026.12 – | 기술 블로그. 온프렘 → AWS 마이그레이션 실전기와 DE → MLOps 연재, GitHub Actions 자동 배포 | Jekyll, GitHub Actions |
 | Quant MLOps Pipeline | 2027.01 – | 시장 데이터 수집 파이프라인을 학습 · 실험 관리 · 배포 · 모니터링까지 확장하는 개인 프로젝트 (진행 중) | Python, Spark, MLflow, Docker |
-| Data Center Cooling RL | <!-- 기간 --> | 데이터센터 냉각 제어 강화학습, SAC · TD3 · PPO 성능 비교 (대학원 프로젝트) | Python, PyTorch, Stable-Baselines3 |
+| Data Center Cooling RL | 2026 | 데이터센터 냉각 제어 강화학습, SAC · TD3 · PPO 성능 비교 (대학원 프로젝트) | Python, PyTorch, Stable-Baselines3 |
 
-<!--
-작성 메모 (커밋 전 삭제)
-- 기간 두 곳 채우기
-- Projects 표의 저장소는 공개한 뒤 링크 연결. 강화학습 프로젝트는 직접 작성한 코드이고 수업 규정상 공개 가능할 때만 남기기
-- 퇴직 후 'Data Engineer · DataOps Team Lead' 표기는 그대로 두되, 상단 GitHub Bio는 1월 1일에 변경
--->
