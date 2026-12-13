@@ -46,7 +46,7 @@
 ## 🗒️ Experience
 
 ### NICE ZiniData (Seoul, Korea) — Data Engineer · DataOps Team Lead
-기간 : 2019.04 – 2026.12
+* 2019.04 – 2026.12 *
 - 온프렘 Hadoop/Hive 플랫폼의 **AWS 레이크하우스(Glue · Iceberg · Lake Formation · S3) 마이그레이션을 기획부터 구현까지 리딩**
 - Airflow · Spark 기반 데이터 파이프라인 구축과 운영 자동화
 - 카드사 · POS 데이터 기반 **업종 분류 모델** 개발 · 운영 · 재학습, POS 데이터 기반 메뉴 분류 모델 개발
@@ -54,7 +54,7 @@
 - 팀원 전원 이탈 이후 **팀을 재구성하고 DataOps 팀장**으로 팀 운영
 
 ### B-UM Soft (Seoul, Korea) — Data Analyst
-기간 : 2018.01 – 2019.04
+* 2018.01 – 2019.04 *
 - 여행 추천 알고리즘 개발
 - Hadoop / Spark 기반 분석 플랫폼 구축
 - 문화기술 컨설팅, Hyperledger Fabric 기반 채용정보 플랫폼 컨설팅
